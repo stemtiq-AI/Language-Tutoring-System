@@ -1,0 +1,150 @@
+[
+  {
+    "question_id": "Q-GRM-001",
+    "skill": "grammar",
+    "cefr_level": "A2",
+    "difficulty": 0.25,
+    "topic": "past_simple",
+    "format": "fill_in_blank",
+    "prompt": "Yesterday, I ___ (go) to the market.",
+    "correct_answer": "went",
+    "distractors": ["goed", "gone", "going"],
+    "feedback": "The past simple of 'go' is 'went' (irregular verb)."
+  },
+  {
+    "question_id": "Q-GRM-002",
+    "skill": "grammar",
+    "cefr_level": "B1",
+    "difficulty": 0.42,
+    "topic": "conditional_type_1",
+    "format": "fill_in_blank",
+    "prompt": "If it ___ (rain) tomorrow, we will stay home.",
+    "correct_answer": "rains",
+    "distractors": ["will rain", "rained", "is raining"],
+    "feedback": "In Type 1 conditionals, use present simple in the if-clause: 'If it rains...'"
+  },
+  {
+    "question_id": "Q-GRM-003",
+    "skill": "grammar",
+    "cefr_level": "B1",
+    "difficulty": 0.50,
+    "topic": "conditional_type_2",
+    "format": "fill_in_blank",
+    "prompt": "If I ___ (be) rich, I would travel the world.",
+    "correct_answer": "were",
+    "distractors": ["was", "am", "would be"],
+    "feedback": "In Type 2 conditionals, use 'were' for all subjects (subjunctive): 'If I were rich...'"
+  },
+  {
+    "question_id": "Q-GRM-004",
+    "skill": "grammar",
+    "cefr_level": "B1",
+    "difficulty": 0.48,
+    "topic": "passive_voice",
+    "format": "sentence_transformation",
+    "prompt": "Rewrite in passive: 'The chef prepared the meal.'",
+    "correct_answer": "The meal was prepared by the chef.",
+    "distractors": [],
+    "feedback": "Passive voice: Object becomes subject + was/were + past participle + by agent."
+  },
+  {
+    "question_id": "Q-GRM-005",
+    "skill": "grammar",
+    "cefr_level": "B2",
+    "difficulty": 0.60,
+    "topic": "reported_speech",
+    "format": "sentence_transformation",
+    "prompt": "Report: She said, 'I will finish the report tomorrow.'",
+    "correct_answer": "She said (that) she would finish the report the next day.",
+    "distractors": [],
+    "feedback": "In reported speech: will → would, tomorrow → the next day, I → she."
+  },
+  {
+    "question_id": "Q-VOC-001",
+    "skill": "vocabulary",
+    "cefr_level": "A2",
+    "difficulty": 0.20,
+    "topic": "basic_vocabulary",
+    "format": "multiple_choice",
+    "prompt": "Choose the correct meaning of 'purchase':",
+    "correct_answer": "to buy something",
+    "distractors": ["to sell something", "to break something", "to find something"],
+    "feedback": "'Purchase' is a formal word meaning 'to buy'."
+  },
+  {
+    "question_id": "Q-VOC-002",
+    "skill": "vocabulary",
+    "cefr_level": "B1",
+    "difficulty": 0.45,
+    "topic": "collocations",
+    "format": "fill_in_blank",
+    "prompt": "You should ___ a decision before Friday.",
+    "correct_answer": "make",
+    "distractors": ["do", "take", "have"],
+    "feedback": "The collocation is 'make a decision' (not 'do' or 'take')."
+  },
+  {
+    "question_id": "Q-VOC-003",
+    "skill": "vocabulary",
+    "cefr_level": "B2",
+    "difficulty": 0.58,
+    "topic": "academic_vocabulary",
+    "format": "multiple_choice",
+    "prompt": "The data ___ that temperatures are rising globally.",
+    "correct_answer": "indicates",
+    "distractors": ["says", "talks", "speaks"],
+    "feedback": "'Indicates' is the academic register choice for presenting evidence or data."
+  },
+  {
+    "question_id": "Q-RDG-001",
+    "skill": "reading",
+    "cefr_level": "B1",
+    "difficulty": 0.40,
+    "topic": "reading_comprehension",
+    "format": "multiple_choice",
+    "prompt": "[After reading a short passage about climate change] What is the main idea of the passage?",
+    "correct_answer": "Human activities are the primary cause of recent climate change.",
+    "distractors": [
+      "Climate change is a natural phenomenon.",
+      "Scientists disagree about climate change.",
+      "Climate change only affects polar regions."
+    ],
+    "feedback": "The main idea is stated in the topic sentence: human activities drive recent climate change."
+  },
+  {
+    "question_id": "Q-LST-001",
+    "skill": "listening",
+    "cefr_level": "B1",
+    "difficulty": 0.45,
+    "topic": "fast_speech_reduction",
+    "format": "dictation",
+    "prompt": "[Audio clip — natural speed] Write what you hear.",
+    "correct_answer": "I'm going to the store. Do you want to come?",
+    "distractors": [],
+    "feedback": "In natural speech, 'going to' often sounds like 'gonna' and 'want to' like 'wanna'."
+  },
+  {
+    "question_id": "Q-WRT-001",
+    "skill": "writing",
+    "cefr_level": "B1",
+    "difficulty": 0.50,
+    "topic": "paragraph_structure",
+    "format": "guided_writing",
+    "prompt": "Write a paragraph (60-80 words) about the advantages of learning a second language. Include a topic sentence, two supporting points, and a concluding sentence.",
+    "correct_answer": "MODEL: Learning a second language offers significant benefits. First, it opens up career opportunities in international companies. Additionally, it allows you to connect with people from different cultures and understand their perspectives. In conclusion, investing time in language learning is a valuable step toward personal and professional growth.",
+    "distractors": [],
+    "feedback": "A strong paragraph has: (1) a clear topic sentence, (2) supporting details with transitions, (3) a concluding sentence that wraps up."
+  },
+  {
+    "question_id": "Q-SPK-001",
+    "skill": "speaking",
+    "cefr_level": "B1",
+    "difficulty": 0.45,
+    "topic": "fluency_hesitation",
+    "format": "picture_description",
+    "prompt": "[Image of a busy city street] Describe what you see in this image. Speak for at least 30 seconds.",
+    "correct_answer": "Assessment criteria: fluency, vocabulary range, grammatical accuracy, coherence",
+    "distractors": [],
+    "feedback": "To improve fluency: use fillers like 'well', 'actually', 'you know' instead of long pauses."
+  }
+]

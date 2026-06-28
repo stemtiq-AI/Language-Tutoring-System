@@ -1,0 +1,69 @@
+{
+  "_comment": "CEFR level descriptors and can-do statements. Internship project — simplified from official CEFR framework.",
+  "levels": {
+    "A1": {
+      "label": "Beginner",
+      "score_range": [0.00, 0.17],
+      "global_descriptor": "Can understand and use familiar everyday expressions and very basic phrases.",
+      "can_do": [
+        "Can introduce themselves and ask/answer simple personal questions",
+        "Can interact in a simple way if the other person talks slowly",
+        "Can write a short, simple postcard or fill in a form"
+      ]
+    },
+    "A2": {
+      "label": "Elementary",
+      "score_range": [0.17, 0.33],
+      "global_descriptor": "Can communicate in simple and routine tasks requiring a direct exchange of information.",
+      "can_do": [
+        "Can describe in simple terms aspects of their background and immediate environment",
+        "Can handle short social exchanges and make simple transactions",
+        "Can write short, simple notes, messages, and personal letters"
+      ]
+    },
+    "B1": {
+      "label": "Intermediate",
+      "score_range": [0.33, 0.50],
+      "global_descriptor": "Can deal with most situations likely to arise while travelling and can describe experiences, events, and ambitions.",
+      "can_do": [
+        "Can enter unprepared into conversations on familiar topics",
+        "Can understand the main points of clear standard input on familiar matters",
+        "Can produce simple connected text on topics of personal interest",
+        "Can describe experiences and events, briefly give reasons and explanations"
+      ]
+    },
+    "B2": {
+      "label": "Upper Intermediate",
+      "score_range": [0.50, 0.67],
+      "global_descriptor": "Can interact with a degree of fluency and spontaneity that makes regular interaction with native speakers possible.",
+      "can_do": [
+        "Can understand the main ideas of complex text on both concrete and abstract topics",
+        "Can produce clear, detailed text on a wide range of subjects",
+        "Can explain a viewpoint on a topical issue giving advantages and disadvantages",
+        "Can understand extended speech and lectures and follow complex lines of argument"
+      ]
+    },
+    "C1": {
+      "label": "Advanced",
+      "score_range": [0.67, 0.83],
+      "global_descriptor": "Can use language flexibly and effectively for social, academic and professional purposes.",
+      "can_do": [
+        "Can understand a wide range of demanding, longer texts and recognize implicit meaning",
+        "Can express ideas fluently and spontaneously without much searching for expressions",
+        "Can produce clear, well-structured, detailed text on complex subjects",
+        "Can use language flexibly for social, academic and professional purposes"
+      ]
+    },
+    "C2": {
+      "label": "Mastery",
+      "score_range": [0.83, 1.00],
+      "global_descriptor": "Can understand with ease virtually everything heard or read and can express themselves spontaneously with precision.",
+      "can_do": [
+        "Can summarize information from different spoken and written sources",
+        "Can express themselves spontaneously, very fluently and precisely",
+        "Can understand virtually everything heard or read",
+        "Can differentiate finer shades of meaning even in complex situations"
+      ]
+    }
+  }
+}

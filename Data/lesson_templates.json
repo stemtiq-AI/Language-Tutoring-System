@@ -1,0 +1,106 @@
+[
+  {
+    "template_id": "TMPL-GRM-COND",
+    "topic": "conditional_sentences_type_1_2",
+    "skill_focus": "grammar",
+    "cefr_level": "B1",
+    "phases": [
+      {
+        "phase": "introduction",
+        "difficulty_range": [0.30, 0.50],
+        "content": "Explanation of Type 1 (real/possible) and Type 2 (unreal/hypothetical) conditionals with examples.",
+        "exercise_types": ["multiple_choice", "matching"]
+      },
+      {
+        "phase": "practice",
+        "difficulty_range": [0.50, 0.70],
+        "content": "Fill-in-the-blank and sentence transformation exercises on both conditional types.",
+        "exercise_types": ["fill_in_blank", "sentence_transformation", "error_correction"]
+      },
+      {
+        "phase": "application",
+        "difficulty_range": [0.70, 0.90],
+        "content": "Write sentences about your own life using Type 1 and Type 2 conditionals.",
+        "exercise_types": ["guided_writing", "free_production"]
+      }
+    ]
+  },
+  {
+    "template_id": "TMPL-GRM-PASS",
+    "topic": "passive_voice_present_past",
+    "skill_focus": "grammar",
+    "cefr_level": "B1",
+    "phases": [
+      {
+        "phase": "introduction",
+        "difficulty_range": [0.30, 0.45],
+        "content": "Explanation of passive voice formation (subject + be + past participle) with present and past tense examples.",
+        "exercise_types": ["matching", "multiple_choice"]
+      },
+      {
+        "phase": "practice",
+        "difficulty_range": [0.45, 0.65],
+        "content": "Convert active sentences to passive and vice versa.",
+        "exercise_types": ["sentence_transformation", "fill_in_blank"]
+      },
+      {
+        "phase": "application",
+        "difficulty_range": [0.65, 0.85],
+        "content": "Identify whether active or passive voice is more appropriate in context.",
+        "exercise_types": ["error_correction", "guided_writing"]
+      }
+    ]
+  },
+  {
+    "template_id": "TMPL-WRT-PARA",
+    "topic": "paragraph_structure_and_coherence",
+    "skill_focus": "writing",
+    "cefr_level": "B1",
+    "phases": [
+      {
+        "phase": "introduction",
+        "difficulty_range": [0.35, 0.50],
+        "content": "Identify topic sentences, supporting details, and conclusions in model paragraphs.",
+        "exercise_types": ["paragraph_ordering", "matching"]
+      },
+      {
+        "phase": "practice",
+        "difficulty_range": [0.50, 0.70],
+        "content": "Rearrange scrambled paragraphs; add linking words to improve coherence.",
+        "exercise_types": ["paragraph_ordering", "gap_fill"]
+      },
+      {
+        "phase": "application",
+        "difficulty_range": [0.70, 0.85],
+        "content": "Write original paragraphs on given topics with correct structure.",
+        "exercise_types": ["guided_writing"]
+      }
+    ]
+  },
+  {
+    "template_id": "TMPL-LST-NAT",
+    "topic": "listening_natural_speech_patterns",
+    "skill_focus": "listening",
+    "cefr_level": "B1",
+    "phases": [
+      {
+        "phase": "introduction",
+        "difficulty_range": [0.30, 0.45],
+        "content": "Slow-speed examples of connected speech features: elision, linking, weak forms.",
+        "exercise_types": ["dictation", "matching"]
+      },
+      {
+        "phase": "practice",
+        "difficulty_range": [0.45, 0.65],
+        "content": "Natural-speed dialogues with comprehension questions and gap-fill.",
+        "exercise_types": ["comprehension_questions", "gap_fill_audio"]
+      },
+      {
+        "phase": "application",
+        "difficulty_range": [0.65, 0.80],
+        "content": "Listen to a lecture excerpt and summarize key points.",
+        "exercise_types": ["comprehension_questions", "summary_writing"]
+      }
+    ]
+  }
+]

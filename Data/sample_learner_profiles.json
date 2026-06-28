@@ -1,0 +1,35 @@
+[
+  {
+    "learner_id": "LRN-2026-00451",
+    "name": "Maria Garcia",
+    "native_language": "Spanish",
+    "target_language": "English",
+    "self_reported_level": "B1",
+    "learning_goals": ["business_communication", "academic_writing"],
+    "time_budget_hours_per_week": 5,
+    "preferred_learning_style": "visual",
+    "registered_at": "2026-06-15T09:00:00Z"
+  },
+  {
+    "learner_id": "LRN-2026-00452",
+    "name": "Wei Zhang",
+    "native_language": "Mandarin",
+    "target_language": "English",
+    "self_reported_level": "A2",
+    "learning_goals": ["daily_conversation", "travel"],
+    "time_budget_hours_per_week": 3,
+    "preferred_learning_style": "auditory",
+    "registered_at": "2026-06-16T14:00:00Z"
+  },
+  {
+    "learner_id": "LRN-2026-00453",
+    "name": "Ahmed Hassan",
+    "native_language": "Arabic",
+    "target_language": "English",
+    "self_reported_level": "B2",
+    "learning_goals": ["academic_writing", "professional"],
+    "time_budget_hours_per_week": 7,
+    "preferred_learning_style": "reading_writing",
+    "registered_at": "2026-06-17T11:00:00Z"
+  }
+]

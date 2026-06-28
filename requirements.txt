@@ -1,0 +1,23 @@
+# Adaptive Language Tutoring System
+# Disclaimer: Internship project meant for upskilling.
+
+# --- NLP & Language Processing (would be used in production) ---
+# spacy>=3.7.0               # NLP pipeline for text analysis
+# transformers>=4.36.0       # Hugging Face models for language assessment
+# langdetect>=1.0.9          # Language detection
+# nltk>=3.8.0                # Natural Language Toolkit
+
+# --- Speech (would be used in production) ---
+# openai-whisper>=20231117   # Speech-to-text for listening/speaking assessment
+# gTTS>=2.5.0                # Text-to-speech for audio exercises
+
+# --- LLM Integration (would be used in production) ---
+# openai>=1.6.0              # GPT for exercise generation and feedback
+# anthropic>=0.8.0           # Claude for adaptive content creation
+
+# --- Data & Storage (would be used in production) ---
+# sqlalchemy>=2.0.0          # Database for learner profiles
+# redis>=5.0.0               # Caching for spaced repetition queues
+
+# --- Actually used in demo ---
+# (standard library only — json, logging, datetime, typing)
